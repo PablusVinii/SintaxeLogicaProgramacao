@@ -1,5 +1,5 @@
 public class CadastroBasicoDePacienteFHIR {
-    public static void main(String[] args) {
+    static void main(String[] args) {
 
         // DECLARAÇÃO DAS VARIAVEIS
 
